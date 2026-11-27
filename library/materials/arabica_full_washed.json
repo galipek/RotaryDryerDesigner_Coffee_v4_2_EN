@@ -1,0 +1,14 @@
+{
+  "material_name": "Arabica Parchment Coffee (Full-Washed)",
+  "rho_s": 620.0,
+  "C_ps": 1850.0,
+  "k_s": 0.18,
+  "T_s_limit_C": 55.0,
+  "v_g_carryover": 4.8,
+  "arrhenius_slope": -2244.0,
+  "arrhenius_intercept": -4.051,
+  "n_P": 1.3844,
+  "A_H": 0.00034871,
+  "B_H": 1.5461,
+  "C_H": 26.65
+}

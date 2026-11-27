@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below."
+title: "RotaryDryerDesigner_Coffee: 1D Axial Modeling and Tornado Sensitivity Analysis for Continuous Coffee Bean Rotary Dryers in Python"
+version: 4.2.0
+date-released: 2026-11-27
+license: MIT
+type: software
+authors:
+  - family-names: "RotaryDryerDesigner Coffee"
+    given-names: "Development Team"
+keywords:
+  - "rotary dryer"
+  - "coffee beans"
+  - "1D axial modeling"
+  - "Page-Arrhenius kinetics"
+  - "Tornado sensitivity analysis"
+  - "Python"
+references:
+  - type: article
+    title: "RotaryDryerDesigner: A MATLAB app for preliminary sizing and axial simulation of direct-heated rotary dryers"
+    authors:
+      - family-names: "Zalazar Oliva"
+        given-names: "Carlos"
+    journal: "SoftwareX"
+    volume: 35
+    year: 2026
+    doi: "10.1016/j.softx.2026.103015"

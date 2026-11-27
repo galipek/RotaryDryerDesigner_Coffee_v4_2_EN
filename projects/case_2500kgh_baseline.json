@@ -1,0 +1,116 @@
+{
+  "software": "RotaryDryerDesigner_Coffee_v4.2_EN",
+  "saved_at": "2026-11-27T08:13:06",
+  "parameters": {
+    "sim_mode": "design",
+    "flow_mode": "co-current",
+    "m_wet_in_kgh": 2500.0,
+    "MC_in_wb": 0.5,
+    "MC_out_wb": 0.12,
+    "T_g_in": 115.0,
+    "T_g_out_est": 62.0,
+    "T_s_in": 27.0,
+    "T_s_out_est": 48.0,
+    "Y_in": 0.012,
+    "v_g": 2.2,
+    "T_amb": 27.0,
+    "P_atm": 101325.0,
+    "material_name": "Arabica Parchment Coffee (Full-Washed)",
+    "rho_s": 620.0,
+    "C_ps": 1850.0,
+    "k_s": 0.18,
+    "T_s_limit_C": 55.0,
+    "v_g_carryover": 4.8,
+    "N_rpm": 10.0,
+    "drum_slope_deg": 2.2,
+    "phi_nom": 0.22,
+    "C_gs": 1.25,
+    "f_loss": 0.1,
+    "wall_thickness": 0.006,
+    "D_i_fixed": 3.19,
+    "L_drum_fixed": 12.312,
+    "arrhenius_slope": -2244.0,
+    "arrhenius_intercept": -4.051,
+    "n_P": 1.3844,
+    "C_pg": 1009.2,
+    "C_pv": 1860.0,
+    "C_pw": 4186.0,
+    "R_da": 287.058,
+    "sigma": 5.670374419e-08,
+    "A_H": 0.00034871,
+    "B_H": 1.5461,
+    "C_H": 26.65,
+    "k_FM": 14.5,
+    "N_ref_rpm": 10.0,
+    "G_ref": 1.0,
+    "n_gs": 0.62,
+    "C_gw": 0.098,
+    "n_gw": 0.67,
+    "C_sw": 11.6,
+    "n_sw": 0.3,
+    "u_a": 1.0,
+    "nu_a": 1.568e-05,
+    "k_a": 0.02624,
+    "Pr_a": 0.707,
+    "C_o": 0.027,
+    "m_o": 0.805,
+    "eps_gs": 0.15,
+    "eps_gw": 0.15,
+    "eps_ws": 0.75,
+    "eps_wo": 0.8,
+    "LHV_fuel": 42000000.0,
+    "eta_burner": 0.85,
+    "enable_dynamic_sorption": true,
+    "enable_hydro_coupling": true,
+    "dz": 0.1,
+    "max_length": 50.0,
+    "sweep_N_rpm": [
+      5.0,
+      8.0,
+      10.0,
+      13.0,
+      20.0
+    ],
+    "sweep_C_gs": [
+      0.4,
+      0.8,
+      1.25,
+      1.65,
+      2.1
+    ]
+  },
+  "summary": {
+    "co_current": {
+      "D_i": 3.189650916699967,
+      "L_req": 12.438068489965328,
+      "t_res_hr": 4.990959552116776,
+      "T_s_max": 31.101213937784458,
+      "T_g_out": 65.07584449733571,
+      "RH_out": 0.19489541142808758,
+      "status": "PASS"
+    },
+    "counter_current": {
+      "D_i": 3.1898486669484813,
+      "L_req": 12.019642267522082,
+      "t_res_hr": 4.828966818282932,
+      "T_s_max": 48.21097403572104,
+      "T_g_out": 64.21814041791555,
+      "RH_out": 0.20253737077480016,
+      "status": "PASS"
+    },
+    "tornado_top3": [
+      {
+        "label": "Initial Moisture (MC_in,wb)",
+        "total_swing_pct": 59.54461608349389
+      },
+      {
+        "label": "Drum Slope (theta)",
+        "total_swing_pct": 28.419771426336794
+      },
+      {
+        "label": "Gas Velocity (v_g)",
+        "total_swing_pct": 26.311912526846488
+      }
+    ]
+  }
+}
